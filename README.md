@@ -1,21 +1,49 @@
 # Exercícios de Python – Curso em Vídeo
 
-Este repositório contém minhas soluções para os exercícios do curso de Python do Curso em Vídeo, ministrado pelo professor Gustavo Guanabara.
+Este repositório reúne as minhas soluções para os exercícios do curso **Python 3 – Curso em Vídeo**, ministrado pelo professor Gustavo Guanabara.
 
-## Estrutura do repositório
+O objetivo é registrar minha evolução na linguagem Python, praticando lógica de programação e consolidando os conceitos aprendidos ao longo do curso.
 
-* Mundo 1: conceitos iniciais de programação
-* Mundo 2: (em andamento)
+## Conteúdo
 
-## Tecnologias utilizadas
+- ✅ Mundo 1 – Fundamentos de Python
+- ✅ Mundo 2 – Estruturas de controle
+- ⏳ Mundo 3 – Em andamento
 
-* Python 3
+## Tecnologias
 
-## Objetivo
+- Python 3
 
-Praticar lógica de programação e desenvolver habilidades fundamentais para a área de desenvolvimento de software.
+## Objetivos de aprendizagem
 
-## Autor
+- Desenvolver lógica de programação;
+- Aprender a resolver problemas utilizando Python;
+- Praticar estruturas condicionais e de repetição;
+- Criar uma base sólida para estudos mais avançados em desenvolvimento de software.
+
+## Como executar
+
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/WesleySantooss/python-exercicios-curso-em-video.git
+   ```
+
+2. Acesse a pasta desejada.
+
+3. Execute qualquer exercício com:
+
+   ```bash
+   python nome_do_arquivo.py
+   ```
+
+## Sobre
+
+Este repositório faz parte do meu processo de aprendizagem durante a graduação em Análise e Desenvolvimento de Sistemas, servindo como registro da minha evolução em programação.
+
+---
+
+**Autor**
 
 Wesley Santos Souza
+
 GitHub: https://github.com/WesleySantooss
